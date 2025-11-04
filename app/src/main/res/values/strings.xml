@@ -1,4 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">AboutMeApp</string>
     <string name="name">Mary Gwyneth Dayot</string>
+    <string name="yellow_star">Yellow Star</string>
+
+    <string name="bio">
+        \n\nI’m an IT student at Xavier University who strives to excel in tech.
+        \n\nI’m continuously learning, exploring, and growing — always hopeful about what I can achieve in this ever-evolving field.
+        \n\nAs an Information Technology student, I am passionate about exploring how technology shapes and improves the way we live, work, and communicate.
+        \n\nMy studies have allowed me to develop a solid foundation in programming, database management, and system development while gaining hands-on experience in solving real-world problems through innovative digital solutions.
+        \n\nI am driven by curiosity and a desire to continuously learn about emerging technologies such as artificial intelligence, cybersecurity, and cloud computing.
+        \n\nThrough both academic projects and practical applications, I aim to build the technical and analytical skills necessary to contribute meaningfully to the ever-evolving IT industry.
+        \n\nI’m an IT student at Xavier University who strives to excel in tech.
+        \n\nI’m continuously learning, exploring, and growing — always hopeful about what I can achieve in this ever-evolving field.
+        \n\nAs an Information Technology student, I am passionate about exploring how technology shapes and improves the way we live, work, and communicate.
+        \n\nMy studies have allowed me to develop a solid foundation in programming, database management, and system development while gaining hands-on experience in solving real-world problems through innovative digital solutions.
+        \n\nI am driven by curiosity and a desire to continuously learn about emerging technologies such as artificial intelligence, cybersecurity, and cloud computing.
+        \n\nThrough both academic projects and practical applications, I aim to build the technical and analytical skills necessary to contribute meaningfully to the ever-evolving IT industry.
+    </string>
+
+    <string name="what_is_ur_nickname">What is your nickname?</string>
+    <string name="done">Done</string>
 </resources>
